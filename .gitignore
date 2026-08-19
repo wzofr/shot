@@ -1,0 +1,5 @@
+__pycache__/
+core/__pycache__
+core/scripts/__pycache__
+
+screenshots/
